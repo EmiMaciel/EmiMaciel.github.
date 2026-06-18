@@ -1,0 +1,411 @@
+/* ================================= */
+/* RESET GENERAL */
+/* ================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg,#0A192F,#1D4ED8);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* ================================= */
+/* HEADER */
+/* ================================= */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 15px rgba(0,0,0,.15);
+    z-index: 1000;
+}
+
+    .header h2 {
+        color: #0A192F;
+        font-size: 30px;
+        font-weight: bold;
+    }
+
+/* ================================= */
+/* BOTÓN MENÚ */
+/* ================================= */
+
+.menu-btn {
+    position: absolute;
+    left: 25px;
+    background: none;
+    border: none;
+    font-size: 40px;
+    cursor: pointer;
+    color: #0A192F;
+    transition: .3s;
+}
+
+    .menu-btn:hover {
+        transform: scale(1.1);
+    }
+
+/* ================================= */
+/* MENÚ LATERAL */
+/* ================================= */
+
+.menu-lateral {
+    position: fixed;
+    top: 0;
+    left: -350px;
+    width: 320px;
+    height: 100%;
+    background: white;
+    padding-top: 100px;
+    transition: .4s;
+    box-shadow: 5px 0 20px rgba(0,0,0,.25);
+    z-index: 999;
+    overflow-y: auto;
+}
+
+    .menu-lateral.activo {
+        left: 0;
+    }
+
+    .menu-lateral a {
+        display: block;
+        padding: 20px 30px;
+        text-decoration: none;
+        color: #0A192F;
+        font-size: 18px;
+        font-weight: bold;
+        border-bottom: 1px solid #E5E7EB;
+        transition: .3s;
+    }
+
+        .menu-lateral a:hover {
+            background: #EFF6FF;
+            color: #2563EB;
+            padding-left: 40px;
+        }
+
+/* ================================= */
+/* OVERLAY */
+/* ================================= */
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,.55);
+    opacity: 0;
+    visibility: hidden;
+    transition: .4s;
+    z-index: 998;
+}
+
+    .overlay.activo {
+        opacity: 1;
+        visibility: visible;
+    }
+
+/* ================================= */
+/* HERO */
+/* ================================= */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 140px 20px 80px;
+}
+
+.hero-contenido {
+    width: 100%;
+    max-width: 1100px;
+}
+
+.bienvenida {
+    font-size: 18px;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 90px;
+    line-height: 1;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+    .hero h1 span {
+        display: block;
+        color: #93C5FD;
+    }
+
+.linea {
+    width: 220px;
+    height: 6px;
+    background: white;
+    border-radius: 20px;
+    margin: 30px auto;
+}
+
+.imagen-principal {
+    width: 100%;
+    max-width: 550px;
+    display: block;
+    margin: 40px auto;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.35);
+    transition: .4s;
+}
+
+    .imagen-principal:hover {
+        transform: scale(1.03);
+    }
+
+.frase {
+    max-width: 850px;
+    margin: 0 auto 30px;
+    font-size: 28px;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+.descripcion {
+    max-width: 850px;
+    margin: 0 auto;
+    font-size: 22px;
+    line-height: 1.8;
+}
+
+/* ================================= */
+/* TÍTULO TEMAS */
+/* ================================= */
+
+.titulo-temas {
+    margin-top: 60px;
+    margin-bottom: 25px;
+    font-size: 34px;
+    font-weight: bold;
+}
+
+/* ================================= */
+/* LISTA DE TEMAS */
+/* ================================= */
+
+.lista-temas {
+    max-width: 850px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+    .lista-temas a {
+        display: block;
+        padding: 22px;
+        text-decoration: none;
+        color: #0A192F;
+        font-size: 18px;
+        font-weight: bold;
+        border-bottom: 1px solid #E5E7EB;
+        transition: .3s;
+    }
+
+        .lista-temas a:hover {
+            background: #EFF6FF;
+            padding-left: 35px;
+        }
+/* ================================= */
+/* DISEÑO PREMIUM PARA TEMAS */
+/* ================================= */
+
+.titulo-pagina {
+    background: linear-gradient(135deg,#2563EB,#1E40AF);
+    color: white;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.25);
+}
+
+.contenido-tema {
+    background: white;
+    color: #0A192F;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 50px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.25);
+    text-align: left;
+}
+
+    .contenido-tema h2 {
+        background: #EFF6FF;
+        color: #2563EB;
+        padding: 15px 20px;
+        border-left: 6px solid #2563EB;
+        border-radius: 12px;
+        margin-top: 35px;
+        margin-bottom: 20px;
+        font-size: 24px;
+    }
+
+    .contenido-tema p {
+        font-size: 19px;
+        line-height: 2;
+        margin-bottom: 20px;
+    }
+
+    .contenido-tema ul {
+        padding-left: 30px;
+    }
+
+    .contenido-tema li {
+        font-size: 18px;
+        line-height: 1.8;
+        margin-bottom: 12px;
+    }
+
+/* ================================= */
+/* BOTÓN REGRESAR */
+/* ================================= */
+
+.btn-regresar {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 35px;
+    background: white;
+    color: #0A192F;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.25);
+    transition: .3s;
+}
+
+    .btn-regresar:hover {
+        transform: scale(1.05);
+    }
+
+/* ================================= */
+/* FOOTER */
+/* ================================= */
+
+.footer {
+    background: white;
+    color: #0A192F;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 80px;
+    border-top: 5px solid #2563EB;
+}
+
+.redes-sociales {
+    margin-bottom: 25px;
+}
+
+    .redes-sociales a {
+        text-decoration: none;
+        color: #0A192F;
+        font-weight: bold;
+        margin: 0 15px;
+        font-size: 18px;
+        transition: .3s;
+    }
+
+        .redes-sociales a:hover {
+            color: #2563EB;
+        }
+
+.footer-links {
+    margin-bottom: 20px;
+}
+
+    .footer-links p {
+        margin: 8px 0;
+        font-size: 15px;
+    }
+
+.footer-copy {
+    font-size: 16px;
+    font-weight: bold;
+    border-top: 1px solid #D1D5DB;
+    padding-top: 20px;
+}
+
+/* ================================= */
+/* RESPONSIVE */
+/* ================================= */
+
+@media(max-width:768px) {
+
+    .header h2 {
+        font-size: 22px;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .titulo-pagina {
+        font-size: 28px;
+        padding: 20px;
+    }
+
+    .titulo-temas {
+        font-size: 26px;
+    }
+
+    .frase {
+        font-size: 22px;
+    }
+
+    .descripcion {
+        font-size: 18px;
+    }
+
+    .contenido-tema {
+        padding: 25px;
+    }
+
+        .contenido-tema h2 {
+            font-size: 20px;
+        }
+
+        .contenido-tema p,
+        .contenido-tema li {
+            font-size: 16px;
+        }
+
+    .menu-lateral {
+        width: 280px;
+    }
+
+    .imagen-principal {
+        max-width: 100%;
+    }
+
+    .redes-sociales a {
+        display: block;
+        margin: 10px 0;
+    }
+}
